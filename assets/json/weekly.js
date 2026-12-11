@@ -1,8 +1,8 @@
 window.WAKATIME_WEEKLY = {
-  "updated_at": "2026-12-10T14:16:11.826Z",
+  "updated_at": "2026-12-11T14:52:41.967Z",
   "stats": {
-    "total_hours": 12.21,
-    "daily_avg": 1.74,
+    "total_hours": 8.38,
+    "daily_avg": 1.2,
     "trend": "falling",
     "max_day": {
       "date": "2026-12-05",
@@ -11,11 +11,6 @@ window.WAKATIME_WEEKLY = {
     }
   },
   "days": [
-    {
-      "date": "2026-12-04",
-      "hours": 3.83,
-      "text": "3 hrs 49 mins"
-    },
     {
       "date": "2026-12-05",
       "hours": 5.65,
@@ -45,12 +40,17 @@ window.WAKATIME_WEEKLY = {
       "date": "2026-12-10",
       "hours": 0,
       "text": "0 secs"
+    },
+    {
+      "date": "2026-12-11",
+      "hours": 0,
+      "text": "0 secs"
     }
   ],
   "ai": {
-    "title": "渐入佳境",
-    "quote": "保持节奏，每一行代码都是通往赛博朋克的砖瓦。",
-    "tarot": "🌱 The Empress (皇后)",
-    "theme_color": "#80ed99"
+    "title": "休养生息",
+    "quote": "代码写得少，Bug 自然少。这是某种程度上的绝对胜利。",
+    "tarot": "🛌 The Hermit (隐士)",
+    "theme_color": "#a0c4ff"
   }
 };
